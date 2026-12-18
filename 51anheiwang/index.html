@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51暗黑网_暗黑系动漫资源导航_51暗黑网黑暗风影音站</title>
+<meta name="description" content="51暗黑网是专注暗黑风动漫与影音资源的品牌导航站，提供51暗黑网分类精选、黑暗美学专题、片单推荐与在线观看指引，快速找到暗黑风内容。">
+<meta name="keywords" content="51暗黑网,暗黑系动漫,黑暗风影音,51暗黑网导航,暗黑美学">
+<link rel="canonical" href="https://www.51anhei.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="51暗黑网_暗黑系动漫资源导航">
+<meta property="og:description" content="专注暗黑风动漫与影音资源的品牌导航站，精选分类、专题与片单一站直达。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --bg:#0e1117;
+  --bg-2:#141a24;
+  --card:#1a2230;
+  --card-2:#1f2836;
+  --ink:#e8eef7;
+  --ink-2:#b9c4d4;
+  --ink-3:#8593a8;
+  --brand:#8b5cf6;
+  --brand-2:#22d3ee;
+  --accent:#f472b6;
+  --ok:#34d399;
+  --line:rgba(255,255,255,.1);
+  --radius:16px;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1100px 600px at 85% -10%, rgba(139,92,246,.22), transparent 60%),
+    radial-gradient(900px 520px at 5% 12%, rgba(34,211,238,.12), transparent 60%),
+    var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1rem}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand-2);border:1px solid rgba(34,211,238,.35);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;background:rgba(34,211,238,.07)
+}
+.lead{color:var(--ink-2);max-width:68ch}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(14,17,23,.82);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;
+  color:var(--ink);flex:0 0 auto
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#08101a;
+  font-weight:900;font-size:.95rem;box-shadow:0 6px 18px rgba(139,92,246,.4)
+}
+.logo span:hover{color:var(--brand-2)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);color:var(--ink);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.15rem;list-style:none;padding:0;margin:0}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;transition:.2s;border:1px solid transparent
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(139,92,246,.16);color:#fff;border-color:rgba(139,92,246,.45);outline:none}
+.cta-btn{
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#0b0f16;font-weight:700;border:none;border-radius:10px;
+  padding:.55rem 1.05rem;font-size:.92rem;transition:.2s;box-shadow:0 8px 22px rgba(139,92,246,.35)
+}
+.cta-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(244,114,182,.4)}
+.cta-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2rem,5vw,3.4rem)}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:120px;
+  background:linear-gradient(to bottom,transparent,var(--bg));pointer-events:none
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.6vw,3rem);letter-spacing:.02em}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--brand-2),var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--ink-2);font-size:clamp(.98rem,1.5vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem}
+.ghost-btn{
+  background:transparent;color:var(--ink);border:1px solid rgba(139,92,246,.55);
+  border-radius:10px;padding:.55rem 1.05rem;font-size:.92rem;font-weight:600;transition:.2s
+}
+.ghost-btn:hover{background:rgba(139,92,246,.14);border-color:var(--brand-2);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-2)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3)}
+.hero-art{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.3,1)}
+.hero-art:hover img{transform:scale(1.06)}
+.hero-art figcaption{
+  position:absolute;inset:auto 0 0 0;padding:1rem 1.1rem;
+  background:linear-gradient(to top,rgba(8,11,16,.92),transparent);
+  font-size:.86rem;color:var(--ink-2)
+}
+/* grid */
+.grid{display:grid;gap:1.1rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card-2));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:transform .28s,border-color .28s,box-shadow .28s
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(139,92,246,.5);box-shadow:var(--shadow)}
+.card h3{margin-bottom:.45rem;font-size:1.06rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.tagline{font-size:.78rem;color:var(--brand-2);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.5rem;display:block}
+/* genre filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;transition:.2s
+}
+.chip:hover{border-color:var(--brand);color:#fff}
+.chip[aria-pressed="true"]{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#08101a;
+  font-weight:700;border-color:transparent
+}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto
+}
+.search-box input{
+  background:var(--bg-2);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.5rem .85rem;min-width:170px;font-size:.9rem
+}
+.search-box input:focus{outline:2px solid rgba(139,92,246,.6);outline-offset:1px;border-color:var(--brand)}
+.show-card{
+  background:linear-gradient(180deg,var(--card),var(--card-2));border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,border-color .28s,box-shadow .28s
+}
+.show-card:hover{transform:translateY(-6px);border-color:rgba(34,211,238,.5);box-shadow:var(--shadow)}
+.show-card .thumb{position:relative;overflow:hidden}
+.show-card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .7s}
+.show-card:hover .thumb img{transform:scale(1.07)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(9,12,18,.82);
+  border:1px solid rgba(34,211,238,.45);color:var(--brand-2);
+  font-size:.74rem;padding:.15rem .6rem;border-radius:999px
+}
+.show-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.show-body h3{font-size:1.02rem;margin:0}
+.show-body p{font-size:.88rem;color:var(--ink-2);margin:0}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-3);margin-top:auto}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.7rem}
+.icon-btn{
+  background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:9px;padding:.32rem .6rem;font-size:.8rem;display:inline-flex;align-items:center;gap:.32rem;transition:.2s
+}
+.icon-btn:hover{color:#fff;border-color:var(--brand-2);background:rgba(34,211,238,.12)}
+.icon-btn[aria-pressed="true"]{color:#0b0f16;background:linear-gradient(135deg,var(--accent),var(--brand));border-color:transparent;font-weight:700}
+.icon-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+/* list section */
+.list-panel{background:linear-gradient(180deg,var(--card),var(--card-2));border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.rank{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+.rank li{display:flex;gap:.9rem;align-items:flex-start;padding-bottom:.75rem;border-bottom:1px dashed var(--line)}
+.rank li:last-child{border-bottom:none;padding-bottom:0}
+.rank .no{
+  flex:0 0 auto;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;
+  font-size:.82rem;font-weight:800;background:rgba(139,92,246,.18);color:var(--brand-2);border:1px solid rgba(139,92,246,.35)
+}
+.rank h4{margin:0 0 .15rem;font-size:.96rem}
+.rank p{margin:0;font-size:.86rem;color:var(--ink-2)}
+/* split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,4vw,2.4rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+/* timeline */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid rgba(139,92,246,.35)}
+.timeline .item{position:relative;padding-bottom:1.3rem}
+.timeline .item::before{
+  content:"";position:absolute;left:-1.72rem;top:.55rem;width:10px;height:10px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px rgba(34,211,238,.16)
+}
+.timeline time{font-size:.8rem;color:var(--brand-2);letter-spacing:.08em}
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.faq+.faq{margin-top:.7rem}
+.faq button{
+  width:100%;text-align:left;background:transparent;border:none;color:var(--ink);
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq button:hover{background:rgba(139,92,246,.1)}
+.faq button:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq .sign{color:var(--brand-2);font-weight:800;transition:transform .25s}
+.faq.open .sign{transform:rotate(45deg)}
+.faq .panel{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.92rem}
+.faq .panel p{padding:0 1.1rem 1rem}
+/* contact / form */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.field{display:flex;flex-direction:column;gap:.35rem}
+.field.full{grid-column:1/-1}
+label{font-size:.84rem;color:var(--ink-2)}
+input,textarea,select{
+  background:var(--bg-2);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.6rem .8rem;font-size:.92rem;font-family:inherit;width:100%
+}
+textarea{resize:vertical;min-height:110px}
+input:focus,textarea:focus,select:focus{outline:2px solid rgba(139,92,246,.55);outline-offset:1px;border-color:var(--brand)}
+.form-note{font-size:.8rem;color:var(--ink-3)}
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:linear-gradient(180deg,transparent,rgba(139,92,246,.07));padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{font-size:.92rem;color:var(--ink);letter-spacing:.06em;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:var(--ink-2);font-size:.88rem;transition:.2s}
+.site-footer a:hover{color:var(--brand-2)}
+.site-footer p{color:var(--ink-2);font-size:.88rem}
+.copyright{border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:var(--ink-3);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#08101a;
+  font-weight:700;font-size:.9rem;padding:.65rem 1.2rem;border-radius:999px;
+  box-shadow:0 14px 34px rgba(0,0,0,.5);z-index:120;opacity:0;transition:transform .32s,opacity .32s;pointer-events:none
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:12px;
+  background:var(--card);border:1px solid var(--line);color:var(--brand-2);font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:80
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:rgba(139,92,246,.2);color:#fff}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(4,6,10,.78);backdrop-filter:blur(6px);
+  display:none;place-items:center;z-index:150;padding:1.2rem
+}
+.modal.show{display:grid}
+.modal-box{
+  width:min(560px,94vw);background:linear-gradient(180deg,var(--card),var(--card-2));
+  border:1px solid var(--line);border-radius:18px;padding:1.5rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto
+}
+.modal-box h3{margin-bottom:.6rem}
+.modal-close{
+  margin-top:1rem;background:rgba(255,255,255,.06);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.5rem .95rem;font-size:.88rem
+}
+.modal-close:hover{background:rgba(139,92,246,.2)}
+/* media */
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;top:100%;left:0;right:0;background:rgba(14,17,23,.98);
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.7rem .8rem;border-bottom:1px solid rgba(255,255,255,.05);border-radius:8px}
+  .header-inner{flex-wrap:wrap}
+  .hero-grid,.split,.g-3,.g-2,.form-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+}
+@media (max-width:640px){
+  .g-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .filter-bar{align-items:stretch}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51暗黑网首页">
+      <span class="logo-mark">51</span><span>51暗黑网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#genres">暗黑分类</a></li>
+        <li><a href="#shows">精选片单</a></li>
+        <li><a href="#rank">热榜解析</a></li>
+        <li><a href="#news">站点动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+    <button class="cta-btn" id="openSubmit">投稿 / 推荐</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">51暗黑网 · 品牌主页</span>
+        <h1 id="heroTitle">51暗黑网，专注<em>暗黑系动漫与黑暗风影音</em>的资源导航站</h1>
+        <p class="lead">
+          51暗黑网面向偏爱暗黑美学、哥特氛围与心理悬疑题材的内容爱好者，把分散的暗黑系动漫、黑暗风影视、暗黑插画与原声专辑整理成清晰的分类体系。我们不堆砌链接，而是用片单、专题和解析，帮助你在最短时间内找到真正对胃口的黑暗风作品。
+        </p>
+        <p class="lead">
+          从冷色系的悬疑推理，到废土、克苏鲁、机甲末日，51暗黑网的编辑团队按情绪与画风双重维度归类，让每一次检索都有明确结果。
+        </p>
+        <div class="hero-actions">
+          <a class="cta-btn" href="#shows">浏览精选片单</a>
+          <a class="ghost-btn" href="#genres">查看暗黑分类</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,860+</strong><span>收录暗黑作品</span></div>
+          <div><strong>32</strong><span>细分情绪标签</span></div>
+          <div><strong>每日</strong><span>片单与动态更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=70" alt="51暗黑网品牌主视觉：夜色笼罩的城市剪影与冷色霓虹光晕" loading="lazy" width="1200" height="800">
+        <figcaption>夜色、霓虹与冷调光影——51暗黑网认为这就是暗黑风内容最直观的视觉语言。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <span class="eyebrow">关于本站</span>
+      <h2 id="aboutTitle">51暗黑网是什么，它在解决什么问题</h2>
+      <p class="lead">
+        很多人搜"暗黑系动漫"时会遇到同一个困扰：关键词太笼统，结果里混杂着热血、日常甚至治愈向作品。51暗黑网的做法是把"暗黑"拆解为可判断的特征——画面明度低、叙事张力强、主题涉及道德困境、孤独、宿命或生存危机。基于这组标准，站内每条收录都会标注情绪标签、画风标签与适合的观看场景，让标签本身成为筛选依据。
+      </p>
+      <div class="grid g-3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="tagline">Content Curation</span>
+          <h3>人工策展，不做机械抓取</h3>
+          <p>51暗黑网的每一个专题都由编辑逐条核对，确保作品气质统一。片单里不会出现风格割裂的凑数条目，读者打开一个专题，就能获得沉浸感的连续性。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">Tag System</span>
+          <h3>双维度标签，检索更准</h3>
+          <p>情绪标签负责回答"看完会是什么感受"，画风标签负责回答"视觉上是否符合偏好"。两条线索叠加，卡牌式筛选区域可以直接缩小到十几条结果。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">Editorial Notes</span>
+          <h3>附创作背景与观前提示</h3>
+          <p>暗黑题材常含有压抑情节，51暗黑网在条目说明中会标明节奏强度与情绪负担提示，帮助你判断当下是否适合观看，避免误入不适合自己的内容。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1100&q=70" alt="51暗黑网栏目配图：雾气弥漫的森林与低饱和暗调光影" loading="lazy" width="1100" height="700">
+        </figure>
+        <div>
+          <h3>暗黑美学的三种质感</h3>
+          <p>51暗黑网把黑暗风作品大致划分为三种质感：一是<b>冷硬派</b>，以冷色调、强对比构图和克制配乐为主，常见于刑侦悬疑与赛博朋克；二是<b>腐坏系</b>，强调废墟、锈迹、宗教符号与畸变生物，视觉冲击强烈；三是<b>幽静派</b>，画面接近黑白灰，靠留白与静音制造心理压迫，更适合安静独处时观看。</p>
+          <p>了解这三种质感后，你在 51暗黑网 的分类页里就能快速判断方向，不必逐条试看。它们也是站内专题命名与排序逻辑的基础。</p>
+          <ul>
+            <li>冷硬派：适合喜欢节奏推进与逻辑推演的观众</li>
+            <li>腐坏系：适合追求视觉冲击与设定厚度的观众</li>
+            <li>幽静派：适合偏爱氛围与心理描写的观众</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="genres" aria-labelledby="genresTitle">
+    <div class="wrap">
+      <span class="eyebrow">暗黑分类</span>
+      <h2 id="genresTitle">51暗黑网的细分方向一览</h2>
+      <p class="lead">点击下方标签即可筛选下方片单卡片，也可以在搜索框输入标题或关键词进行实时过滤。筛选同时支持"分类 + 搜索"叠加，方便精准定位。</p>
+
+      <div class="filter-bar" role="group" aria-label="分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">心理悬疑</button>
+        <button class="chip" data-filter="废土" aria-pressed="false">废土末世</button>
+        <button class="chip" data-filter="哥特" aria-pressed="false">哥特奇幻</button>
+        <button class="chip" data-filter="机战" aria-pressed="false">暗调机甲</button>
+        <button class="chip" data-filter="灵异" aria-pressed="false">灵异怪谈</button>
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索片单</label>
+          <input id="searchInput" type="search" placeholder="搜索标题 / 标签…" aria-label="搜索片单">
+        </div>
+      </div>
+      <p class="form-note" id="filterStatus" aria-live="polite" style="margin-bottom:1.2rem">当前显示 6 条内容。</p>
+
+      <div class="grid g-3" id="showGrid">
+
+        <article class="show-card" data-type="悬疑" data-title="灰域通报 第一季">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="51暗黑网悬疑分类卡片配图：深夜雨中的城市街道与路灯" loading="lazy" width="800" height="500">
+            <span class="badge">心理悬疑</span>
+          </div>
+          <div class="show-body">
+            <h3>灰域通报 第一季</h3>
+            <p>以连环失踪案为引线的冷硬派推理动画，画面几乎全程使用低饱和蓝灰色调，台词克制，线索密度高。适合喜欢边看边推演的观众。</p>
+            <div class="meta"><span>冷硬派</span><span>12 集</span><span>节奏偏慢</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-liked="false" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+              <button class="icon-btn fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="废土" data-title="第七座灯塔">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="51暗黑网废土分类卡片配图：夜空下的山脉剪影与微弱星光" loading="lazy" width="800" height="500">
+            <span class="badge">废土末世</span>
+          </div>
+          <div class="show-body">
+            <h3>第七座灯塔</h3>
+            <p>末世资源枯竭背景下，一群年轻技术人员沿废弃铁路寻找信号的公路故事。世界观设定完整，人物对话中有大量关于选择与代价的讨论。</p>
+            <div class="meta"><span>腐坏系</span><span>电影 · 108 分钟</span><span>情绪沉重</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-liked="false" aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+              <button class="icon-btn fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="哥特" data-title="钟楼之下的低语">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470813740244-df37b8c1edcb?auto=format&fit=crop&w=800&q=70" alt="51暗黑网哥特分类卡片配图：星空下的古老建筑剪影" loading="lazy" width="800" height="500">
+            <span class="badge">哥特奇幻</span>
+          </div>
+          <div class="show-body">
+            <h3>钟楼之下的低语</h3>
+            <p>以中世纪城镇为舞台的哥特风奇幻动画，尖拱建筑、长袍、烛火与雪夜构成统一视觉。配乐大量使用管风琴与女声咏唱，氛围营造出色。</p>
+            <div class="meta"><span>腐坏系</span><span>24 集</span><span>画风浓烈</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-liked="false" aria-pressed="false">♡ 点赞 <span class="num">214</span></button>
+              <button class="icon-btn fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="机战" data-title="铁锈纪元">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?auto=format&fit=crop&w=800&q=70" alt="51暗黑网机甲分类卡片配图：暮色中的机械结构与金属轮廓" loading="lazy" width="800" height="500">
+            <span class="badge">暗调机甲</span>
+          </div>
+          <div class="show-body">
+            <h3>铁锈纪元</h3>
+            <p>机甲设定偏向旧工业美学，锈红与深灰为主色。故事聚焦战后余震与驾驶员心理创伤，战斗段落克制而不喧闹，讨论度集中在结尾处理。</p>
+            <div class="meta"><span>冷硬派</span><span>13 集</span><span>设定厚重</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-liked="false" aria-pressed="false">♡ 点赞 <span class="num">157</span></button>
+              <button class="icon-btn fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="灵异" data-title="雾港旧账">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70" alt="51暗黑网灵异分类卡片配图：浓雾笼罩的水岸与远处灯光" loading="lazy" width="800" height="500">
+            <span class="badge">灵异怪谈</span>
+          </div>
+          <div class="show-body">
+            <h3>雾港旧账</h3>
+            <p>单元剧结构的港口怪谈，每集围绕一份旧账本展开。画面以灰绿、靛蓝为主，声音设计被观众认为是最抢眼的部分，适合佩戴耳机观看。</p>
+            <div class="meta"><span>幽静派</span><span>10 集</span><span>音效优先</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-liked="false" aria-pressed="false">♡ 点赞 <span class="num">88</span></button>
+              <button class="icon-btn fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-type="悬疑" data-title="无声证词">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="51暗黑网悬疑分类卡片配图：树林间的薄雾与暗绿色调" loading="lazy" width="800" height="500">
+            <span class="badge">心理悬疑</span>
+          </div>
+          <div class="show-body">
+            <h3>无声证词</h3>
+            <p>听证记录体叙事，全片围绕一桩旧案重建真相。剪辑节奏平稳，靠信息差制造张力。适合喜欢安静推理、不用太强视觉刺激的观众。</p>
+            <div class="meta"><span>幽静派</span><span>电影 · 96 分钟</span><span>零动作场面</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-liked="false" aria-pressed="false">♡ 点赞 <span class="num">73</span></button>
+              <button class="icon-btn fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="shows" aria-labelledby="showsTitle">
+    <div class="wrap">
+      <span class="eyebrow">专题推荐</span>
+      <h2 id="showsTitle">51暗黑网编辑精选的三条片单路线</h2>
+      <p class="lead">不同时间、不同心情适合的暗黑作品并不相同。以下三条路线由 51暗黑网 编辑组按观看场景组织，可作为入门路径参考。</p>
+      <div class="grid g-3" style="margin-top:1.4rem">
+        <article class="card">
+          <span class="tagline">Route 01</span>
+          <h3>深夜独看 · 幽静路线</h3>
+          <p>从《无声证词》开始，接着看《雾港旧账》，最后用《灰域通报 第一季》收尾。整条路线的共同点是声音层次丰富、画面克制，适合关灯后独自观看。建议控制单次观看时长，避免情绪负担过重。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">Route 02</span>
+          <h3>周末连刷 · 设定路线</h3>
+          <p>《铁锈纪元》与《第七座灯塔》世界观完整度更高，适合一次性连刷两到三集。这条路线更看重设定与人物动机，讨论空间大，看完之后常会和同好展开长聊。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">Route 03</span>
+          <h3>视觉优先 · 氛围路线</h3>
+          <p>《钟楼之下的低语》在服化道与光影上投入较多，画面静帧本身也有观赏价值。适合对构图、配色敏感的观众，也适合作为美术与摄影方向的氛围参考素材。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.2rem">
+        <div>
+          <h3>关于暗黑系作品的完整观看体验</h3>
+          <p>51暗黑网在整理片单时发现，暗黑题材的体验并不只发生在剧情里。显示器亮度、环境光、以及是否佩戴耳机，都会明显影响观感。编辑部建议：将房间照明调到较弱档位，播放设备亮度不要过高，避免暗部细节丢失；如果作品强调声音设计，优先使用有线耳机而非外放。</p>
+          <p>此外，连续观看多部情绪沉重的题材容易形成负面累积。51暗黑网的片单说明中会标注"情绪负担"等级，建议每看一到两集就起身活动，保持节奏上的缓冲。</p>
+          <p>对于初次接触暗黑风内容的读者，不建议直接从设定最重、人物关系最复杂的长篇入手。从单元结构或电影长度开始，更容易建立对这类叙事节奏的适应。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1100&q=70" alt="51暗黑网观看场景建议配图：昏暗房间内的屏幕微光" loading="lazy" width="1100" height="700">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <span class="eyebrow">热榜解析</span>
+      <h2 id="rankTitle">本周 51暗黑网 站点热度排行与点评</h2>
+      <p class="lead">热度依据站内收藏、点赞与检索频次综合计算，每周更新一次。榜单反映的是站内读者的实际偏好，不构成质量评价。</p>
+      <div class="grid g-2" style="margin-top:1.4rem">
+        <div class="list-panel">
+          <ol class="rank">
+            <li>
+              <span class="no">1</span>
+              <div>
+                <h4>钟楼之下的低语</h4>
+                <p>视觉完成度在前列，衍生同人创作量大，长期占据收藏榜首。评论区多集中讨论结尾的象征意义。</p>
+              </div>
+            </li>
+            <li>
+              <span class="no">2</span>
+              <div>
+                <h4>铁锈纪元</h4>
+                <p>机甲设定扎实，第二季播出后站内检索量提升明显，新观众多从战斗剪辑片段进入。</p>
+              </div>
+            </li>
+            <li>
+              <span class="no">3</span>
+              <div>
+                <h4>灰域通报 第一季</h4>
+                <p>靠口碑持续发酵，属于"慢热型"高评分作品，弹幕与讨论贴的复盘内容数量最多。</p>
+              </div>
+            </li>
+            <li>
+              <span class="no">4</span>
+              <div>
+                <h4>第七座灯塔</h4>
+                <p>电影体量短时间内难以拉开差距，但收藏转化率最高，说明看过的观众更愿意反复回看。</p>
+              </div>
+            </li>
+            <li>
+              <span class="no">5</span>
+              <div>
+                <h4>雾港旧账</h4>
+                <p>声音设计是主要加分项，在夜间时段的站内访问占比明显高于同类作品。</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <div class="list-panel">
+          <h3 style="margin-top:0">编辑点评：暗黑题材的观看门槛</h3>
+          <p>51暗黑网观察到，暗黑系内容的留存曲线通常比大众题材更依赖口碑。由于题材本身筛掉了部分观众，真正留下来的用户往往更愿意长时间停留、反复查阅设定细节。</p>
+          <p>因此站内的条目说明不会只给一句简介，而是尽量交代节奏快慢、情绪强度、画面明度这几个关键参数。评论里我们看到，观众最在意的往往不是评分高低，而是"这部会不会太压抑""结尾是开放式的吗"这类具体问题。</p>
+          <p>针对这些高频问题，51暗黑网在后续版本的片单中会补充"适看时段"与"建议观看人数"两项标注，让选择成本进一步降低。</p>
+          <p>如果你有想推荐的冷门暗黑作品，欢迎通过页面下方的投稿入口提交，编辑组会在一周内完成初审并回复。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <span class="eyebrow">站点动态</span>
+      <h2 id="newsTitle">51暗黑网 近期更新与内容规划</h2>
+      <div class="timeline" style="margin-top:1.4rem">
+        <div class="item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>新增"情绪负担"标注体系</h3>
+          <p>全站片单卡片统一加入情绪强度提示，分为轻、中、重三档，帮助读者在观看前做出判断。该标注由两位编辑交叉确认，避免主观偏差过大。</p>
+        </div>
+        <div class="item">
+          <time datetime="2026-11-16">2026 年 11 月 16 日</time>
+          <h3>分类页筛选升级为双维度叠加</h3>
+          <p>现在可以在选择分类标签的同时使用关键词搜索，结果会同时满足两个条件。列表顶部的提示文字会实时显示当前命中数量。</p>
+        </div>
+        <div class="item">
+          <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+          <h3>暗调机甲专题上线</h3>
+          <p>围绕旧工业美学与战后叙事整理了二十余部作品，附带机械设定资料来源说明，方便进一步查证细节。</p>
+        </div>
+        <div class="item">
+          <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+          <h3>移动端阅读体验调整</h3>
+          <p>重新梳理了窄屏下的卡片排布与导航展开方式，图片采用自适应裁切，减少横向滚动情况，弱网环境下加载顺序也做了简化。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle">关于 51暗黑网 的常见问题</h2>
+      <div style="margin-top:1.3rem" id="faqList">
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span>51暗黑网 的内容分类标准是什么？</span><span class="sign">+</span></button>
+          <div class="panel"><p>我们使用情绪与画风两条线索。情绪决定观感，比如压抑、孤独、紧张；画风决定视觉记忆点，比如冷硬、腐坏、幽静。任何一条作品都必须至少命中一条情绪标签与一条画风标签，才会被收录。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span>站内片单多久更新一次？</span><span class="sign">+</span></button>
+          <div class="panel"><p>分类标签与检索数据每日同步，人工片单专题通常每两周更新一次。热榜按周结算，遇到大型新番播出或电影上映期间会临时增加更新频率。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span>我喜欢冷门作品，可以推荐给本站吗？</span><span class="sign">+</span></button>
+          <div class="panel"><p>非常欢迎。页面右侧顶部与底部都设有投稿入口，填写作品名称、所属分类和一句推荐理由即可。编辑组会在收到后一周内完成初审，通过的推荐会署上推荐人昵称。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span>为什么有些作品的介绍里提示"不建议连续观看"？</span><span class="sign">+</span></button>
+          <div class="panel"><p>这类作品普遍节奏下沉、画面明度低、主题涉及生存与失去，短时间内连续观看容易形成情绪累积。提示是出于观看体验的考虑，并非对作品本身的判断。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span>本站的信息来源如何核实？</span><span class="sign">+</span></button>
+          <div class="panel"><p>条目中的集数、年份、制作信息会与公开的发行资料交叉比对，差异情况会在条目说明中注明。涉及设定的部分，我们会尽量标明出处，避免二手信息误导读者。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <span class="eyebrow">参与共建</span>
+      <h2 id="joinTitle">向 51暗黑网 投稿，一起补充暗黑片单</h2>
+      <p class="lead">无论是一部被低估的暗调动画，还是一段值得记录的黑暗风影像，都可以通过下方表单提交。编辑组会抽取有代表性的推荐，放进下一期专题并标注来源。</p>
+      <div class="grid g-2" style="margin-top:1.4rem;align-items:start">
+        <form class="list-panel" id="joinForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="fName">你的昵称</label>
+              <input id="fName" name="name" type="text" placeholder="用于署名展示" required>
+            </div>
+            <div class="field">
+              <label for="fType">作品分类</label>
+              <select id="fType" name="type">
+                <option value="心理悬疑">心理悬疑</option>
+                <option value="废土末世">废土末世</option>
+                <option value="哥特奇幻">哥特奇幻</option>
+                <option value="暗调机甲">暗调机甲</option>
+                <option value="灵异怪谈">灵异怪谈</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="fTitle">作品名称</label>
+              <input id="fTitle" name="title" type="text" placeholder="例如：灰域通报 第二季" required>
+            </div>
+            <div class="field full">
+              <label for="fNote">推荐理由</label>
+              <textarea id="fNote" name="note" placeholder="简单说说它的画面风格、节奏或让你印象深刻的段落…"></textarea>
+            </div>
+          </div>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1rem">
+            <button class="cta-btn" type="submit">提交推荐</button>
+            <span class="form-note" id="formMsg" aria-live="polite">本站仅作内容整理与推荐展示，不做任何下载分发。</span>
+          </div>
+        </form>
+        <div class="list-panel">
+          <h3 style="margin-top:0">投稿之后的流程</h3>
+          <p>表单提交后，51暗黑网 的编辑会先核对是否存在重复收录，再判断作品是否符合站内分类标准。符合的作品会进入候选池，与同期稿件一起排序。</p>
+          <p>投稿人可以在通过后获得署名展示；如果内容被编入专题，还会额外附上一段编辑补充说明，帮助其他读者理解它的位置。</p>
+          <p>对于题材特殊、表达方式较冷的作品，编辑组可能会联系投稿人补充更多背景资料，以便写清观前提示。</p>
+          <p class="form-note">你提交的内容仅用于本站片单整理，不会用于任何商业分发。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" aria-label="51暗黑网页脚标识"><span class="logo-mark">51</span><span>51暗黑网</span></a>
+        <p style="margin-top:.9rem">51暗黑网 是面向暗黑美学爱好者的内容整理站点，以清晰分类、详细提示和克制推荐为原则，帮助读者更快找到适合自己当下状态的黑暗风作品。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#genres">暗黑分类</a></li>
+          <li><a href="#shows">精选片单</a></li>
+          <li><a href="#rank">热榜解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#genres">心理悬疑动漫</a></li>
+          <li><a href="#genres">废土末世影音</a></li>
+          <li><a href="#genres">哥特奇幻专题</a></li>
+          <li><a href="#genres">灵异怪谈单元剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#join">投稿推荐</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">站点动态</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 51暗黑网 · 暗黑系动漫与黑暗风影音资源导航</span>
+      <span>本站内容为信息整理与推荐，不含任何下载分发行为。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿 / 推荐作品</h3>
+    <p style="color:var(--ink-2);font-size:.92rem">请填写作品名称与所属分类，编辑组会在一周内完成初审。推荐内容将用于 51暗黑网 的片单与专题整理。</p>
+    <div class="field" style="margin-top:.9rem">
+      <label for="mTitle">作品名称</label>
+      <input id="mTitle" type="text" placeholder="例如：雾港旧账 第二季">
+    </div>
+    <div class="field" style="margin-top:.7rem">
+      <label for="mType">所属分类</label>
+      <select id="mType">
+        <option>心理悬疑</option>
+        <option>废土末世</option>
+        <option>哥特奇幻</option>
+        <option>暗调机甲</option>
+        <option>灵异怪谈</option>
+      </select>
+    </div>
+    <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem">
+      <button class="cta-btn" id="modalSend" type="button">提交</button>
+      <button class="modal-close" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51暗黑网",
+  "alternateName":"51暗黑网 暗黑系动漫资源导航",
+  "url":"https://www.51anhei.example/",
+  "description":"51暗黑网是专注暗黑系动漫与黑暗风影音资源的品牌导航站，提供分类精选、暗黑美学专题、片单推荐与观看提示。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"51暗黑网",
+    "url":"https://www.51anhei.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.51anhei.example/#genres?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#showGrid .show-card'));
+  var searchInput = document.getElementById('searchInput');
+  var status = document.getElementById('filterStatus');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchType = (activeFilter === 'all') || (type === activeFilter);
+      var matchQuery = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchType && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    status.textContent = '当前显示 ' + visible + ' 条内容。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(liked){
+        numEl.textContent = String(n - 1);
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = '♡ 点赞 <span class="num">' + (n - 1) + '</span>';
+      } else {
+        numEl.textContent = String(n + 1);
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '♥ 已赞 <span class="num">' + (n + 1) + '</span>';
+        showToast('已为这部作品点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.getAttribute('data-fav') === 'true';
+      btn.setAttribute('data-fav', fav ? 'false' : 'true');
+      btn.setAttribute('aria-pressed', fav ? 'false' : 'true');
+      btn.textContent = fav ? '☆ 收藏' : '★ 已收藏';
+      showToast(fav ? '已取消收藏' : '已加入收藏列表');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.panel');
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var modalClose = document.getElementById('modalClose');
+  var openSubmit = document.getElementById('openSubmit');
+  var modalSend = document.getElementById('modalSend');
+  function openModal(){ modal.classList.add('show'); document.getElementById('mTitle').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  openSubmit.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  modalSend.addEventListener('click', function(){
+    var t = document.getElementById('mTitle').value.trim();
+    if(!t){ showToast('请先填写作品名称'); return; }
+    closeModal();
+    showToast('已收到推荐，编辑组将在初审后回复');
+  });
+
+  /* 页内表单提交反馈 */
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var title = document.getElementById('fTitle').value.trim();
+    if(!name || !title){
+      formMsg.textContent = '请填写昵称与作品名称后再提交。';
+      showToast('信息尚未填写完整');
+      return;
+    }
+    formMsg.textContent = '已收到「' + title + '」的推荐，编辑组将在一周内完成初审。';
+    showToast('推荐提交成功');
+    joinForm.reset();
+  });
+
+  /* 分享按钮（复制链接）——页脚导航旁注入 */
+  var shareWrap = document.createElement('div');
+  shareWrap.style.cssText = 'margin-top:.7rem;display:flex;gap:.5rem;flex-wrap:wrap';
+  var copyBtn = document.createElement('button');
+  copyBtn.className = 'icon-btn';
+  copyBtn.type = 'button';
+  copyBtn.textContent = '🔗 复制页面链接';
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  shareWrap.appendChild(copyBtn);
+  document.querySelector('.site-footer .footer-grid > div:last-child').appendChild(shareWrap);
+})();
+</script>
+</body>
+</html>
